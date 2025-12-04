@@ -1,0 +1,21 @@
+{
+  "Abbreviation": "TEST",
+  "Publisher": "Test Pub",
+  "VersionDate": "20230101",
+  "Testaments": [
+    {
+      "Books": [
+        {
+          "ID": 1,
+          "Name": "Genesis",
+          "Chapters": [
+            {
+              "ID": 1,
+              "Verses": [{"ID": 1, "Text": "In the beginning..."}]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
