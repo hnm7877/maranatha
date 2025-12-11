@@ -5,6 +5,7 @@ import { MongooseModule } from '@nestjs/mongoose';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { BibleModule } from './bible/bible.module';
+import { HabitsModule } from './habits/habits.module';
 
 @Module({
   imports: [
@@ -16,11 +17,14 @@ import { BibleModule } from './bible/bible.module';
       }),
       inject: [ConfigService],
     }),
-    ThrottlerModule.forRoot([{
-      ttl: 60000,
-      limit: 10,
-    }]),
+    ThrottlerModule.forRoot([
+      {
+        ttl: 60000,
+        limit: 10,
+      },
+    ]),
     BibleModule,
+    HabitsModule,
   ],
   controllers: [AppController],
   providers: [AppService],

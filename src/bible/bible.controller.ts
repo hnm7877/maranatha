@@ -9,7 +9,12 @@ export class BibleController {
 
   @Post('import')
   @ApiOperation({ summary: 'Import Bible JSON data' })
-  @ApiBody({ schema: { type: 'object', example: { Abbreviation: 'TEST', Testaments: [] } } })
+  @ApiBody({
+    schema: {
+      type: 'object',
+      example: { Abbreviation: 'TEST', Testaments: [] },
+    },
+  })
   async import(@Body() data: any) {
     return this.bibleService.importBible(data);
   }

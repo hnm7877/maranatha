@@ -2,7 +2,14 @@ import { Module } from '@nestjs/common';
 import { MongooseModule } from '@nestjs/mongoose';
 import { BibleController } from './bible.controller';
 import { BibleService } from './bible.service';
-import { BibleVersion, BibleVersionSchema, Book, BookSchema, Chapter, ChapterSchema } from './schemas/bible.schema';
+import {
+  BibleVersion,
+  BibleVersionSchema,
+  Book,
+  BookSchema,
+  Chapter,
+  ChapterSchema,
+} from './schemas/bible.schema';
 
 @Module({
   imports: [

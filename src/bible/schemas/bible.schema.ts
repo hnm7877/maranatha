@@ -30,7 +30,11 @@ export type BookDocument = Book & Document;
 
 @Schema()
 export class Book {
-  @Prop({ type: MongooseSchema.Types.ObjectId, ref: 'BibleVersion', required: true })
+  @Prop({
+    type: MongooseSchema.Types.ObjectId,
+    ref: 'BibleVersion',
+    required: true,
+  })
   bibleVersion: BibleVersion;
 
   @Prop({ required: true })
@@ -39,7 +43,7 @@ export class Book {
   // The snippet doesn't show Book properties other than "Chapters". I'll add a name/id field which might be needed, or just an index.
   // Actually, I'll stick to the structure. If the JSON has no keys for Book other than Chapters, I might need to generate them or just store the array index?
   // Let's assume there might be a Name or ID. The snippet is truncated. I'll add 'Name' as optional.
-  
+
   @Prop()
   Name: string;
 
